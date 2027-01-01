@@ -7,7 +7,6 @@ article p:first-child {
     background-color: black;
 }
 article p:nth-child(2) {
-    color: black;
 }
 article p:last-child {
     color: red;
